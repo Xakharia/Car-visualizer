@@ -40,17 +40,17 @@ class ArtRenderer(private val size: Int = 320) {
 
         for (i in 0 until count) {
             val target = bars[i].coerceIn(0f, 1f)
-            // Fast attack, smooth exponential fade-out decay
+            // Fast attack, smooth exponential fade-out decay (tuned for 50ms frames)
             displayLevels[i] = if (target >= displayLevels[i]) {
                 target
             } else {
-                max(target, displayLevels[i] * 0.72f)
+                max(target, displayLevels[i] * 0.90f)
             }
-            // Slower fading afterglow envelope
+            // Slower fading afterglow envelope (tuned for 50ms frames)
             ghostLevels[i] = if (displayLevels[i] >= ghostLevels[i]) {
                 displayLevels[i]
             } else {
-                max(displayLevels[i], ghostLevels[i] * 0.88f)
+                max(displayLevels[i], ghostLevels[i] * 0.96f)
             }
 
             val hue = 180f + (150f * i / count.coerceAtLeast(2).let { if (count == 1) 1 else count - 1 })

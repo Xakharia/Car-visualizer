@@ -27,7 +27,7 @@ import com.google.common.util.concurrent.MoreExecutors
 import java.util.concurrent.Callable
 import java.util.concurrent.Executors
 
-private const val FRAME_MS = 160L        // artwork refresh interval for smooth fading bars
+private const val FRAME_MS = 50L         // artwork refresh interval for smooth fading bars
 private const val AUDIO_DELAY_MS = 400L  // raise or lower to line the bars up with the sound
 private const val QUEUE_LIMIT = 50       // the queue is re-sent on every frame, so keep it short
 
