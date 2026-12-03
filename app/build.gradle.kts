@@ -25,9 +25,7 @@ android {
                 "proguard-rules.pro"
             )
         }
-        debug {
-            signingConfig = signingConfigs.getByName("debugConfig")
-        }
+        
     }
 
     compileOptions {
