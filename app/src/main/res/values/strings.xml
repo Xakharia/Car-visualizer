@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Visualizer</string>
+    <string name="app_subtitle">Live Spectrum Album Art for Android Auto</string>
+    <string name="action_play_my_music">Play my music</string>
+    <string name="action_grant_audio_permission">Allow audio access</string>
+    <string name="action_refresh_library">Refresh library</string>
+    <string name="status_auto_ready">Android Auto Media Ready</string>
+    <string name="status_visualizer_active">Live Spectrum Active</string>
+    <string name="status_visualizer_standby">Visualizer Standby</string>
+    <string name="empty_library_title">No music files found on this phone</string>
+    <string name="empty_library_subtitle">Add MP3, FLAC, or M4A audio files to your device storage, or tap refresh after copying tracks.</string>
+    <string name="permission_required_title">Audio permission required</string>
+    <string name="permission_required_subtitle">Allow access to your device audio library so Car Visualizer can play your music and stream live spectrum art to Android Auto.</string>
+    <string name="no_track_title">Ready to Drive</string>
+    <string name="no_track_artist">Tap Play my music or select a track below</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="unknown_title">Untitled track</string>
+    <string name="library_section_title">Phone Library</string>
+    <string name="library_root_title">My music</string>
+    <string name="cd_visualizer_art">Live audio spectrum album artwork</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_refresh">Refresh phone music library</string>
+    <string name="cd_playing_indicator">Currently playing</string>
+</resources>

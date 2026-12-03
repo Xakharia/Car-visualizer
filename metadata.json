@@ -1,0 +1,8 @@
+{
+  "name": "Car Visualizer",
+  "description": "Local music player and Android Auto media service that renders a live FFT audio spectrum visualizer directly onto the now-playing album art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
