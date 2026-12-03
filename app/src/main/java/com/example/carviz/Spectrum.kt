@@ -15,7 +15,7 @@ import kotlin.math.max
 import kotlin.math.pow
 import kotlin.math.sin
 
-const val BANDS = 16
+const val BANDS = 3
 private const val N = 1024
 
 /** Receives the player's own PCM audio (no microphone permission needed) and turns it into bars. */
